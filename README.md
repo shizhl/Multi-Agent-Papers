@@ -142,6 +142,11 @@ Thanks a lot for pioneering effort.
 - task: Planning, Conversation, Cooperation
 - Dataset:ThreeDWorld Multi-Agent Transport (TDW-MAT)
 
+28. [2026/03] Contextual Counterfactual Credit Assignment For Multi-Agent Reinforcement Learning In LLM Collaboration (Eastern Institute of Technology, Ningbo; The Hong Kong Polytechnic University)[[paper](https://arxiv.org/abs/2603.06859)][[code](https://github.com/EIT-EAST-Lab/C3)]
+
+- task: Multi-agent collaboration, credit assignment, mathematical reasoning, coding
+- Dataset: MATH500, CMATH, GSM8K, MBPP-test, MBPP+
+
 28. [2023/09] Autoagent: Enabling Next-Gen Llm Applications Via Multi-Agent Conversation (Microsoft Research) [[paper](https://openreview.net/pdf?id=tEAF9LBdgu)][[code](https://anonymous.4open.science/r/autogen-iclr2024/README.md)]
 
 - task:Math, QA, Decision, Coding, Chat, Chess
