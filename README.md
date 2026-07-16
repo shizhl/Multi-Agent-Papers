@@ -255,6 +255,10 @@ Thanks a lot for pioneering effort.
 - task: Reasoning, Prediction
 - Dataset: SCDB
 
+52. [2026/06] Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy (UMD, CUHK, Stanford)[[paper](https://arxiv.org/abs/2606.24177)] [[code](https://github.com/AutoResearch-Factory/Agon)]
+
+- task: Autonomous Research, Multi-Agent Orchestration, Scientific Discovery
+
 
 
 ## Datasets
@@ -306,6 +310,7 @@ We gather information on commonly used datasets for reference. Please be aware t
 4. Identifying the Risks of LM Agents with an LM-Emulated Sandbox*
 5. Evaluating Multi-Agent Coordination Abilities in Large Language Models
 6. SmartPlay : A Benchmark for LLMs as Intelligent Agents
+7. PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting [[paper]](https://arxiv.org/abs/2606.08878) [[code]](https://github.com/WhymustIhaveaname/PerspectiveGap)
 
 
 
