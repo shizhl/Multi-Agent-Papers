@@ -288,6 +288,7 @@ We gather information on commonly used datasets for reference. Please be aware t
 |[Toolbench](https://github.com/OpenBMB/ToolBench/)|Tool Usage|16k|API function call success rate|[paper](https://arxiv.org/abs/2307.16789)
 [RestBench]( https://github.com/Yifan-Song793/RestGPT/tree/main)|Resolve instructions|157|Understand and execute complex instructions|[paper](https://arxiv.org/abs/2306.06624)|
 |[ToolQA](https://github.com/night-chen/ToolQA/tree/main)|Use external tools for question answering|1.5k|Success rate in answering questions|[paper](https://arxiv.org/pdf/2306.13304.pdf)
+|[ClawBench](https://github.com/reacher-z/ClawBench)|web agent evaluation|283 tasks across live websites (V1/V2)|Task success with request interception and trajectory evidence|[paper](https://arxiv.org/abs/2604.08523)|
 ||||||
 
 ## Simulation with Multi-agent
